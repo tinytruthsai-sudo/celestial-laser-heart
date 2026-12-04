@@ -497,7 +497,20 @@
     entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
   }, { threshold: .12, rootMargin: '0px 0px -6% 0px' }) : null;
   $$('.m').forEach((el, i) => el.style.setProperty('--d', (i % 4) * 110 + 'ms'));
-  $$('.reveal, .m').forEach(el => (io ? io.observe(el) : el.classList.add('in')));
+  const revealables = $$('.reveal, .m');
+  revealables.forEach(el => (io ? io.observe(el) : el.classList.add('in')));
+  // Safety net: some browsers throttle IntersectionObserver (background panes, low-power modes).
+  let revealT = 0;
+  const revealCheck = () => {
+    revealT = 0;
+    const vh = window.innerHeight;
+    revealables.forEach(el => {
+      if (el.classList.contains('in')) return;
+      const r = el.getBoundingClientRect();
+      if (r.top < vh * .94) { el.classList.add('in'); io && io.unobserve(el); }
+    });
+  };
+  window.addEventListener('scroll', () => { if (!revealT) revealT = setTimeout(revealCheck, 180); }, { passive: true });
 
   /* ============================================================ COUNTDOWN */
   (() => {
@@ -607,6 +620,8 @@
     function show(i, dir) {
       idx = (i + items.length) % items.length;
       const it = items[idx];
+      cap.textContent = it.cap;
+      count.textContent = `${idx + 1} / ${items.length}`;
       img.classList.add('is-swapping');
       const pre = new Image();
       pre.onload = pre.onerror = () => {
