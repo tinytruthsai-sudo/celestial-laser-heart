@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zayaan &amp; Alina · Celestial Wedding Invitation · 14 February 2027</title>
+<meta name="description" content="Celestial — A Night Written in the Stars. A cinematic, interactive wedding invitation for Zayaan Malik and Alina Noor, Lahore, 14 February 2027. A fictional portfolio demonstration.">
+<link rel="canonical" href="https://tinytruthsai-sudo.github.io/celestial-laser-heart/">
+<meta name="theme-color" content="#05060c">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Celestial — A Night Written in the Stars">
+<meta property="og:title" content="Zayaan &amp; Alina · A Night Written in the Stars">
+<meta property="og:description" content="You are invited. Five celebrations in Lahore, culminating on 14 February 2027. Open the invitation and watch the stars write it.">
+<meta property="og:url" content="https://tinytruthsai-sudo.github.io/celestial-laser-heart/">
+<meta property="og:image" content="https://tinytruthsai-sudo.github.io/celestial-laser-heart/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A glowing cyan laser heart among the stars above the names Zayaan and Alina">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zayaan &amp; Alina · A Night Written in the Stars">
+<meta name="twitter:description" content="A cinematic digital wedding invitation. 14 February 2027 · Lahore.">
+<meta name="twitter:image" content="https://tinytruthsai-sudo.github.io/celestial-laser-heart/assets/img/og-image.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/syncopate-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Celestial — A Night Written in the Stars","description":"A cinematic interactive wedding invitation concept for Zayaan & Alina. Fictional portfolio demonstration.","url":"https://tinytruthsai-sudo.github.io/celestial-laser-heart/","inLanguage":"en"}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-intro">
+<a class="skip-link" href="#hero">Skip to invitation</a>
+
+<!-- ============ OPENING: LASER HEART ============ -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
+  <canvas class="intro__canvas" id="intro-canvas" aria-hidden="true"></canvas>
+  <p class="visually-hidden" id="intro-title">Zayaan &amp; Alina — A Night Written in the Stars. Opening animation.</p>
+
+  <button class="intro__begin" id="intro-begin" type="button" aria-describedby="intro-hint">
+    <span class="visually-hidden">Begin the invitation</span>
+  </button>
+  <div class="intro__hint" id="intro-hint">
+    <span class="intro__hint-line">Touch the light to begin</span>
+    <span class="intro__hint-sub">or press Enter</span>
+  </div>
+
+  <div class="intro__reveal" aria-live="polite">
+    <p class="intro__date" id="intro-date"><span>14</span><i>·</i><span>02</span><i>·</i><span>2027</span></p>
+    <p class="intro__names" id="intro-names" aria-label="Zayaan and Alina"></p>
+    <p class="intro__tag" id="intro-tag">A Night Written in the Stars</p>
+    <button class="intro__enter btn btn--ghost" id="intro-enter" type="button">Open the invitation</button>
+  </div>
+
+  <div class="intro__foot">
+    <label class="sound-toggle">
+      <input type="checkbox" id="intro-sound" checked>
+      <span class="sound-toggle__track" aria-hidden="true"></span>
+      <span class="sound-toggle__label">Begin with music</span>
+    </label>
+    <button class="intro__skip" id="intro-skip" type="button">Skip intro</button>
+  </div>
+</div>
+
+<!-- Fixed celestial background -->
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <a class="monogram" href="#hero" aria-label="Back to top">Z<span aria-hidden="true">✦</span>A</a>
+  <button class="music" id="music-btn" type="button" aria-pressed="false" aria-label="Play music">
+    <span class="music__icon" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </span>
+    <span class="music__label" id="music-label">Music</span>
+  </button>
+  <audio id="music" preload="none" loop>
+    <source src="assets/audio/outside-the-dream.mp3" type="audio/mpeg">
+  </audio>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero__inner">
+      <p class="eyebrow hero__eyebrow" data-split>Together with their families</p>
+      <h1 class="hero__names" id="hero-title">
+        <span class="hero__name" data-letters>Zayaan</span>
+        <span class="hero__amp">&amp;</span>
+        <span class="hero__name" data-letters>Alina</span>
+      </h1>
+      <p class="hero__tag">A Night Written in the Stars</p>
+      <p class="hero__date"><time datetime="2027-02-14">14 February 2027</time><span aria-hidden="true">✦</span>Lahore, Pakistan</p>
+    </div>
+    <a class="scroll-cue" href="#invitation"><span>Scroll</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- ============ INVITATION / COUPLE ============ -->
+  <section class="invite section" id="invitation" aria-labelledby="invite-title">
+    <div class="container">
+      <p class="eyebrow reveal">The Invitation</p>
+      <h2 class="invite__title reveal" id="invite-title">Two stars, one sky</h2>
+      <p class="invite__msg reveal">
+        With the blessings of the Almighty and the love of our families, we request the honour of your presence
+        as two souls who found each other beneath the same night sky begin their forever.
+        Come and be part of the evenings we will remember for the rest of our lives.
+      </p>
+
+      <div class="couple">
+        <article class="person reveal reveal--left">
+          <div class="person__mark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="44" class="faint"/><path d="M40 42h40L40 78h40"/><circle cx="40" cy="42" r="2.6" class="dot"/><circle cx="80" cy="42" r="2.6" class="dot"/><circle cx="40" cy="78" r="2.6" class="dot"/><circle cx="80" cy="78" r="2.6" class="dot"/></svg>
+          </div>
+          <p class="person__role">The Groom</p>
+          <h3 class="person__name">Zayaan Malik</h3>
+          <p class="person__parents">Son of<br><strong>Mr. &amp; Mrs. Imran Malik</strong></p>
+          <p class="person__bio">An architect who designs buildings by day and maps constellations by night, Zayaan has always believed the best plans are written in light.</p>
+        </article>
+
+        <div class="couple__link" aria-hidden="true">
+          <svg viewBox="0 0 40 240" preserveAspectRatio="none"><path d="M20 0 L20 240"/></svg>
+          <span class="couple__star">✦</span>
+        </div>
+
+        <article class="person reveal reveal--right">
+          <div class="person__mark" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="44" class="faint"/><path d="M38 82L60 36l22 46M46 66h28"/><circle cx="60" cy="36" r="2.6" class="dot"/><circle cx="38" cy="82" r="2.6" class="dot"/><circle cx="82" cy="82" r="2.6" class="dot"/></svg>
+          </div>
+          <p class="person__role">The Bride</p>
+          <h3 class="person__name">Alina Noor</h3>
+          <p class="person__parents">Daughter of<br><strong>Mr. &amp; Mrs. Farooq Ahmed</strong></p>
+          <p class="person__bio">A writer with a telescope on her balcony, Alina collects quiet moments and turns them into stories, and found the best one of all.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section class="countdown section" id="countdown" aria-labelledby="countdown-title">
+    <div class="container">
+      <p class="eyebrow reveal">Until the stars align</p>
+      <h2 class="countdown__title reveal" id="countdown-title">The countdown to our wedding night</h2>
+      <p class="countdown__note reveal">Baraat · 14 February 2027 · 6:00 PM Pakistan Standard Time</p>
+
+      <div class="orbits reveal" id="orbits" role="timer" aria-live="off">
+        <div class="orbit" data-unit="days">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="orbit__track" cx="50" cy="50" r="46"/><circle class="orbit__arc" cx="50" cy="50" r="46" pathLength="100"/></svg>
+          <span class="orbit__num" id="cd-days">--</span><span class="orbit__label">Days</span>
+        </div>
+        <div class="orbit" data-unit="hours">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="orbit__track" cx="50" cy="50" r="46"/><circle class="orbit__arc" cx="50" cy="50" r="46" pathLength="100"/></svg>
+          <span class="orbit__num" id="cd-hours">--</span><span class="orbit__label">Hours</span>
+        </div>
+        <div class="orbit" data-unit="minutes">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="orbit__track" cx="50" cy="50" r="46"/><circle class="orbit__arc" cx="50" cy="50" r="46" pathLength="100"/></svg>
+          <span class="orbit__num" id="cd-minutes">--</span><span class="orbit__label">Minutes</span>
+        </div>
+        <div class="orbit" data-unit="seconds">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="orbit__track" cx="50" cy="50" r="46"/><circle class="orbit__arc" cx="50" cy="50" r="46" pathLength="100"/></svg>
+          <span class="orbit__num" id="cd-seconds">--</span><span class="orbit__label">Seconds</span>
+        </div>
+      </div>
+            <p class="countdown__arrived" id="cd-arrived" hidden>The night has arrived. Thank you for celebrating with us.</p>
+    </div>
+  </section>
+
+  <!-- ============ EVENTS ============ -->
+  <section class="events section" id="events" aria-labelledby="events-title">
+    <div class="container">
+      <p class="eyebrow reveal">Five celebrations</p>
+      <h2 class="events__title reveal" id="events-title">One constellation of celebrations</h2>
+      <p class="events__intro reveal">Each evening is its own star. Together they draw the shape of our wedding week. All venues below are sample venues for this demonstration.</p>
+    </div>
+
+    <!-- MAYUN -->
+    <article class="event event--mayun" id="event-mayun" aria-labelledby="mayun-title">
+      <div class="event__art reveal reveal--left" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs><radialGradient id="g-mayun" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#9fd8ff" stop-opacity=".16"/><stop offset="1" stop-color="#bfe4ff" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="200" cy="230" r="170" fill="url(#g-mayun)"/>
+          <ellipse cx="200" cy="230" rx="160" ry="44" class="ln faint"/>
+          <ellipse cx="200" cy="230" rx="120" ry="30" class="ln"/>
+          <path d="M150 190a64 64 0 1 0 100 -70a52 52 0 1 1 -100 70z" class="fill-ice"/>
+          <g class="twinkle"><circle cx="84" cy="96" r="2.4"/><circle cx="320" cy="80" r="1.8"/><circle cx="300" cy="300" r="2"/><circle cx="96" cy="300" r="1.6"/><circle cx="260" cy="150" r="1.4"/></g>
+        </svg>
+      </div>
+      <div class="event__body reveal reveal--right">
+        <p class="event__num">I · The first light</p>
+        <h3 class="event__name" id="mayun-title">Mayun</h3>
+        <p class="event__desc">The first light of the week. A gentle, intimate evening of blessings and laughter as Alina’s family begins the celebrations with warmth, music and the sweetest of traditions.</p>
+        <dl class="event__meta">
+          <div><dt>Date</dt><dd><time datetime="2027-02-10T19:00+05:00">Wednesday, 10 February 2027</time></dd></div>
+          <div><dt>Time</dt><dd>7:00 PM · Dinner 8:30 PM</dd></div>
+          <div><dt>Venue</dt><dd>The Golden Courtyard, Lahore <span class="tag">Sample venue</span></dd></div>
+        </dl>
+        <div class="cal" data-event="mayun"></div>
+      </div>
+    </article>
+
+    <!-- MEHNDI -->
+    <article class="event event--mehndi" id="event-mehndi" aria-labelledby="mehndi-title">
+      <div class="event__body reveal reveal--left">
+        <p class="event__num">II · A night of colour</p>
+        <h3 class="event__name" id="mehndi-title">Mehndi</h3>
+        <p class="event__desc">A night of colour, rhythm and dance. Henna patterns bloom like constellations on open palms while the dholki sets the pace beneath a canopy of a thousand lights.</p>
+        <dl class="event__meta">
+          <div><dt>Date</dt><dd><time datetime="2027-02-12T19:00+05:00">Friday, 12 February 2027</time></dd></div>
+          <div><dt>Time</dt><dd>7:00 PM · Dinner 8:30 PM</dd></div>
+          <div><dt>Venue</dt><dd>The Emerald Garden, Lahore <span class="tag">Sample venue</span></dd></div>
+        </dl>
+        <div class="cal" data-event="mehndi"></div>
+      </div>
+      <div class="event__art reveal reveal--right" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs><radialGradient id="g-mehndi" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9b7bff" stop-opacity=".4"/><stop offset="1" stop-color="#9b7bff" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="200" cy="200" r="180" fill="url(#g-mehndi)"/>
+          <path class="ln vine" d="M60 340 C120 300 110 230 170 210 S250 170 240 110 S300 50 340 60"/>
+          <path class="ln faint" d="M170 210c-30-6-48-30-44-58c26 6 42 30 44 58zM240 110c22-20 54-20 72-2c-22 18-52 20-72 2zM110 290c-28 4-50-12-58-36c26-4 50 12 58 36zM205 175c8-26 30-42 56-40c-8 26-30 42-56 40z"/>
+          <g class="twinkle"><circle cx="170" cy="210" r="3.2"/><circle cx="240" cy="110" r="3"/><circle cx="340" cy="60" r="2.6"/><circle cx="60" cy="340" r="2.4"/><circle cx="110" cy="290" r="2"/><circle cx="300" cy="230" r="1.6"/><circle cx="90" cy="120" r="1.6"/></g>
+        </svg>
+      </div>
+    </article>
+
+    <!-- NIKAH -->
+    <article class="event event--nikah" id="event-nikah" aria-labelledby="nikah-title">
+      <div class="event__frame reveal reveal--scale">
+        <div class="event__art" aria-hidden="true">
+          <svg viewBox="0 0 400 220">
+            <circle cx="170" cy="110" r="62" class="ln ring-a"/>
+            <circle cx="230" cy="110" r="62" class="ln ring-b"/>
+            <circle cx="200" cy="58" r="3.4" class="fill-ice"/>
+            <path d="M200 40v36M182 58h36" class="ln faint"/>
+          </svg>
+        </div>
+        <p class="event__num">III · The sacred vow</p>
+        <h3 class="event__name" id="nikah-title">Nikah</h3>
+        <p class="event__desc">The sacred heart of our wedding. In the soft light of morning, before our families and with prayers for a lifetime of grace, we will say <em>qubool</em>.</p>
+        <dl class="event__meta event__meta--row">
+          <div><dt>Date</dt><dd><time datetime="2027-02-13T11:00+05:00">Saturday, 13 February 2027</time></dd></div>
+          <div><dt>Time</dt><dd>11:00 AM · Lunch 1:00 PM</dd></div>
+          <div><dt>Venue</dt><dd>The Ivory Pavilion, Lahore <span class="tag">Sample venue</span></dd></div>
+        </dl>
+        <div class="cal cal--center" data-event="nikah"></div>
+      </div>
+    </article>
+
+    <!-- BARAAT -->
+    <article class="event event--baraat" id="event-baraat" aria-labelledby="baraat-title">
+      <div class="baraat__glow" aria-hidden="true"></div>
+      <div class="container baraat__grid">
+        <div class="baraat__head reveal">
+          <p class="event__num">IV · The Wedding Night</p>
+          <h3 class="event__name event__name--xl" id="baraat-title">Baraat</h3>
+          <p class="event__desc">The night written in the stars. Zayaan arrives with his family in a procession of music and light, and by the end of the evening Alina begins her journey to a new home.</p>
+          <p class="event__venue"><time datetime="2027-02-14T18:00+05:00">Sunday, 14 February 2027</time><br>The Royal Grand Ballroom, Lahore <span class="tag">Sample venue</span></p>
+          <div class="cal" data-event="baraat"></div>
+        </div>
+        <ol class="baraat__timeline reveal" aria-label="Baraat schedule">
+          <li><span class="t">6:00 PM</span><span class="d">Baraat arrival</span><span class="s">The procession is welcomed with rose petals and music</span></li>
+          <li><span class="t">8:00 PM</span><span class="d">Dinner</span><span class="s">A celebration feast under the ballroom stars</span></li>
+          <li><span class="t">9:30 PM</span><span class="d">Rukhsati</span><span class="s">A tender farewell as Alina departs with blessings</span></li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- WALIMA -->
+    <article class="event event--walima" id="event-walima" aria-labelledby="walima-title">
+      <div class="container walima__wrap reveal reveal--blur">
+        <div class="walima__galaxy" aria-hidden="true">
+          <svg viewBox="0 0 300 300">
+            <g class="spin">
+              <path class="ln" d="M150 150 m0 -10 a10 10 0 1 1 -10 10 a24 24 0 0 1 24 -24 a40 40 0 0 1 40 40 a60 60 0 0 1 -60 60 a84 84 0 0 1 -84 -84 a110 110 0 0 1 110 -110"/>
+              <path class="ln faint" d="M150 150 m0 10 a10 10 0 1 1 10 -10 a24 24 0 0 1 -24 24 a40 40 0 0 1 -40 -40 a60 60 0 0 1 60 -60 a84 84 0 0 1 84 84 a110 110 0 0 1 -110 110"/>
+            </g>
+            <circle cx="150" cy="150" r="5" class="fill-ice"/>
+          </svg>
+        </div>
+        <div class="walima__body">
+          <p class="event__num">V · Our first evening</p>
+          <h3 class="event__name" id="walima-title">Walima</h3>
+          <p class="event__desc">Our first evening as a married couple, hosted by the Malik family. A graceful banquet of gratitude to close the week, with every star we love gathered in one room.</p>
+          <dl class="event__meta">
+            <div><dt>Date</dt><dd><time datetime="2027-02-16T19:00+05:00">Tuesday, 16 February 2027</time></dd></div>
+            <div><dt>Time</dt><dd>7:00 PM · Dinner 8:30 PM</dd></div>
+            <div><dt>Venue</dt><dd>The Celestial Banquet, Lahore <span class="tag">Sample venue</span></dd></div>
+          </dl>
+          <div class="cal" data-event="walima"></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="container events__all reveal">
+      <button class="btn btn--line" type="button" id="cal-all">Add all five events to your calendar</button>
+      <p class="fine">Downloads a standard .ics file that works with Apple Calendar, Google Calendar and Outlook. Times are in Pakistan Standard Time.</p>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="story section" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <p class="eyebrow reveal">Our story</p>
+      <h2 class="story__title reveal" id="story-title">How the stars wrote us</h2>
+      <ol class="timeline" id="timeline">
+        <li class="timeline__line" aria-hidden="true"><span id="timeline-progress"></span></li>
+        <li class="chapter reveal reveal--story">
+          <span class="chapter__node" aria-hidden="true"></span>
+          <p class="chapter__when">August 2021 · Chapter I</p>
+          <h3 class="chapter__title">The night of falling stars</h3>
+          <p>Friends dragged them both to a rooftop to watch the Perseid meteor shower. Zayaan had brought a star map; Alina had brought a flask of chai. By the third shooting star they were sharing both.</p>
+        </li>
+        <li class="chapter reveal reveal--story">
+          <span class="chapter__node" aria-hidden="true"></span>
+          <p class="chapter__when">2022 – 2024 · Chapter II</p>
+          <h3 class="chapter__title">Orbiting closer</h3>
+          <p>Late-night conversations became long walks, then shared bookshelves and borrowed telescopes. They named a faint star in Orion after a joke only the two of them understand.</p>
+        </li>
+        <li class="chapter reveal reveal--story">
+          <span class="chapter__node" aria-hidden="true"></span>
+          <p class="chapter__when">October 2025 · Chapter III</p>
+          <h3 class="chapter__title">The question beneath the sky</h3>
+          <p>On a quiet hilltop far from the city lights, Zayaan traced a heart in the air with a small beam of light, then asked the question he had rehearsed for months. Alina said yes before he finished.</p>
+        </li>
+        <li class="chapter reveal reveal--story">
+          <span class="chapter__node" aria-hidden="true"></span>
+          <p class="chapter__when">2026 · Chapter IV</p>
+          <h3 class="chapter__title">Written for everyone to see</h3>
+          <p>With both families’ blessings, the date was set for the most romantic night of the year. Now the story continues, and we would love for you to be in the next chapter.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <p class="eyebrow reveal">Gallery</p>
+      <h2 class="gallery__title reveal" id="gallery-title">Moments among the stars</h2>
+      <p class="gallery__note reveal">Original celestial artwork created for this invitation. The couple’s own photographs can replace these at any time.</p>
+      <ul class="mosaic" id="mosaic">
+        <li class="m m--wide"><button type="button" class="m__btn" data-index="0"><img src="assets/img/gallery/orbit-720.webp" data-full="assets/img/gallery/orbit-full.webp" width="720" height="480" loading="lazy" decoding="async" alt="Two bright stars circling each other inside fine elliptical orbit lines, set in a violet and indigo nebula"></button><span class="m__cap">Two Stars, One Orbit</span></li>
+        <li class="m m--tall"><button type="button" class="m__btn" data-index="1"><img src="assets/img/gallery/heart-720.webp" data-full="assets/img/gallery/heart-full.webp" width="720" height="900" loading="lazy" decoding="async" alt="A constellation of stars joined by faint dotted lines in the shape of a heart"></button><span class="m__cap">The Heart Constellation</span></li>
+        <li class="m m--tall"><button type="button" class="m__btn" data-index="2"><img src="assets/img/gallery/rings-720.webp" data-full="assets/img/gallery/rings-full.webp" width="720" height="720" loading="lazy" decoding="async" alt="Two interlocking rings of light, one cyan and one violet, with a star where they meet"></button><span class="m__cap">Rings of Light</span></li>
+        <li class="m m--tall"><button type="button" class="m__btn" data-index="3"><img src="assets/img/gallery/veil-720.webp" data-full="assets/img/gallery/veil-full.webp" width="720" height="900" loading="lazy" decoding="async" alt="A diagonal veil of violet and blue nebula dust scattered with stars"></button><span class="m__cap">Veil of Violet</span></li>
+        <li class="m m--tall"><button type="button" class="m__btn" data-index="4"><img src="assets/img/gallery/lanterns-720.webp" data-full="assets/img/gallery/lanterns-full.webp" width="720" height="900" loading="lazy" decoding="async" alt="Dozens of softly glowing cyan and violet lanterns drifting up into a night sky"></button><span class="m__cap">Lanterns Rising</span></li>
+        <li class="m m--wide"><button type="button" class="m__btn" data-index="5"><img src="assets/img/gallery/moonrise-720.webp" data-full="assets/img/gallery/moonrise-full.webp" width="720" height="480" loading="lazy" decoding="async" alt="A glowing crescent moon over soft hills and the twinkling lights of a distant city"></button><span class="m__cap">Moonrise Over the City</span></li>
+        <li class="m m--wide"><button type="button" class="m__btn" data-index="6"><img src="assets/img/gallery/comet-720.webp" data-full="assets/img/gallery/comet-full.webp" width="720" height="480" loading="lazy" decoding="async" alt="A bright comet with a long blue-white tail streaking diagonally across the stars"></button><span class="m__cap">A Comet’s Promise</span></li>
+        <li class="m m--wide"><button type="button" class="m__btn" data-index="7"><img src="assets/img/gallery/aurora-720.webp" data-full="assets/img/gallery/aurora-full.webp" width="720" height="480" loading="lazy" decoding="async" alt="Faint cyan and violet aurora ribbons glowing above a dark horizon"></button><span class="m__cap">Aurora Waltz</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ RSVP ============ -->
+  <section class="rsvp section" id="rsvp" aria-labelledby="rsvp-title">
+    <div class="container rsvp__grid">
+      <div class="rsvp__intro reveal reveal--left">
+        <p class="eyebrow">RSVP</p>
+        <h2 class="rsvp__title" id="rsvp-title">Will you be our star?</h2>
+        <p>Kindly let us know whether you can join us by <strong>20 January 2027</strong>, so we can save a place for you beneath the lights.</p>
+        <p class="demo-note" role="note"><strong>Demonstration form.</strong> This invitation is a static website, so responses are not sent or stored anywhere. A live version would connect this form to a secure backend.</p>
+      </div>
+
+      <div class="rsvp__card reveal reveal--right">
+        <form class="form" id="rsvp-form" novalidate>
+          <div class="field">
+            <label for="r-name">Your name</label>
+            <input id="r-name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="r-name-err">
+            <p class="field__err" id="r-name-err" aria-live="polite"></p>
+          </div>
+          <fieldset class="field field--choice">
+            <legend>Will you attend?</legend>
+            <div class="choice">
+              <label><input type="radio" name="attend" value="yes" required checked><span>Joyfully accepts</span></label>
+              <label><input type="radio" name="attend" value="no"><span>Regretfully declines</span></label>
+            </div>
+          </fieldset>
+          <div class="field" id="r-guests-field">
+            <label for="r-guests">Number of guests (including you)</label>
+            <div class="stepper">
+              <button type="button" class="stepper__btn" data-step="-1" aria-label="Fewer guests">−</button>
+              <input id="r-guests" name="guests" type="number" inputmode="numeric" min="1" max="6" value="1" aria-describedby="r-guests-hint">
+              <button type="button" class="stepper__btn" data-step="1" aria-label="More guests">+</button>
+            </div>
+            <p class="field__hint" id="r-guests-hint">Up to 6 guests per invitation.</p>
+          </div>
+          <div class="field">
+            <label for="r-msg">A message for the couple <span class="opt">(optional)</span></label>
+            <textarea id="r-msg" name="message" rows="3" maxlength="400"></textarea>
+          </div>
+          <button class="btn btn--glow form__submit" type="submit"><span class="btn__text">Send my response</span><span class="btn__spin" aria-hidden="true"></span></button>
+        </form>
+
+        <div class="confirm" id="rsvp-confirm" hidden tabindex="-1">
+          <svg class="confirm__art" viewBox="0 0 120 110" aria-hidden="true"><path pathLength="1" d="M60 100C20 72 6 50 6 32C6 16 18 6 32 6c12 0 22 7 28 18c6-11 16-18 28-18c14 0 26 10 26 26c0 18-14 40-54 68z"/></svg>
+          <h3 class="confirm__title" id="confirm-title">Thank you</h3>
+          <p class="confirm__text" id="confirm-text"></p>
+          <p class="demo-note demo-note--sm">Demo confirmation. No data has been sent or saved.</p>
+          <button type="button" class="btn btn--ghost" id="rsvp-edit">Edit response</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VENUES ============ -->
+  <section class="venues section" id="venues" aria-labelledby="venues-title">
+    <div class="container">
+      <p class="eyebrow reveal">Venues</p>
+      <h2 class="venues__title reveal" id="venues-title">Where the stars will gather</h2>
+      <p class="venues__intro reveal">These are <strong>sample venues</strong> for this demonstration. Real addresses and map links will appear here once confirmed.</p>
+      <ul class="venue-list">
+        <li class="venue reveal" data-map-url=""><span class="venue__idx">01</span><div><h3>The Golden Courtyard</h3><p>Mayun · 10 February 2027</p></div><p class="venue__addr">Lahore, Pakistan · Address to be announced</p><span class="venue__map" data-map>Map link coming soon</span></li>
+        <li class="venue reveal" data-map-url=""><span class="venue__idx">02</span><div><h3>The Emerald Garden</h3><p>Mehndi · 12 February 2027</p></div><p class="venue__addr">Lahore, Pakistan · Address to be announced</p><span class="venue__map" data-map>Map link coming soon</span></li>
+        <li class="venue reveal" data-map-url=""><span class="venue__idx">03</span><div><h3>The Ivory Pavilion</h3><p>Nikah · 13 February 2027</p></div><p class="venue__addr">Lahore, Pakistan · Address to be announced</p><span class="venue__map" data-map>Map link coming soon</span></li>
+        <li class="venue reveal" data-map-url=""><span class="venue__idx">04</span><div><h3>The Royal Grand Ballroom</h3><p>Baraat · 14 February 2027</p></div><p class="venue__addr">Lahore, Pakistan · Address to be announced</p><span class="venue__map" data-map>Map link coming soon</span></li>
+        <li class="venue reveal" data-map-url=""><span class="venue__idx">05</span><div><h3>The Celestial Banquet</h3><p>Walima · 16 February 2027</p></div><p class="venue__addr">Lahore, Pakistan · Address to be announced</p><span class="venue__map" data-map>Map link coming soon</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SHARE ============ -->
+  <section class="share section" id="share" aria-labelledby="share-title">
+    <div class="container share__grid">
+      <div class="share__text reveal reveal--left">
+        <p class="eyebrow">Share the invitation</p>
+        <h2 class="share__title" id="share-title">Pass the light along</h2>
+        <blockquote class="share__msg" id="share-msg">“You are warmly invited to celebrate the wedding of Zayaan &amp; Alina. A Night Written in the Stars · 14 February 2027 · Lahore.”</blockquote>
+        <div class="share__actions">
+          <a class="btn btn--line" id="share-wa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+            Share on WhatsApp</a>
+          <button class="btn btn--line" type="button" id="share-native" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Share…</button>
+          <button class="btn btn--line" type="button" id="share-copy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h10v10H9zM5 15V5h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            Copy invitation link</button>
+          <button class="btn btn--line" type="button" id="share-cal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            Download calendar</button>
+        </div>
+      </div>
+      <figure class="qr reveal reveal--right">
+        <img src="assets/img/qr-invitation.svg" width="220" height="220" alt="QR code that opens this invitation at tinytruthsai-sudo.github.io/celestial-laser-heart" loading="lazy">
+        <figcaption>Scan to open the invitation</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="closing" id="closing" aria-labelledby="closing-title">
+    <canvas class="closing__canvas" id="closing-canvas" aria-hidden="true"></canvas>
+    <div class="closing__inner">
+      <h2 class="closing__title" id="closing-title">Thank you</h2>
+      <p class="closing__text">for being part of the stars that brought us here. We can’t wait to celebrate beneath the same sky with you.</p>
+      <p class="closing__sign">With love,<br><span>Zayaan &amp; Alina</span></p>
+      <p class="closing__fam">and the Malik &amp; Ahmed families</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p><strong>Celestial — A Night Written in the Stars.</strong> A fictional wedding invitation created as a portfolio demonstration. All names, venues and stories are fictional.</p>
+  <p>Music: “Outside The Dream” by Ashot_Danielyan via <a href="https://pixabay.com/music/ambient-outside-the-dream-futuristic-electronic-cinematic-373520/" target="_blank" rel="noopener">Pixabay</a> (Pixabay Content License). Artwork and code are original.</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
+  <figure class="lightbox__stage">
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lightbox__btn lightbox__close" id="lb-close" type="button" aria-label="Close gallery">✕</button>
+  <button class="lightbox__btn lightbox__prev" id="lb-prev" type="button" aria-label="Previous image">‹</button>
+  <button class="lightbox__btn lightbox__next" id="lb-next" type="button" aria-label="Next image">›</button>
+  <p class="lightbox__count" id="lb-count" aria-live="polite"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><style>.intro{display:none}body.is-intro{overflow:auto}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tinytruthsai-sudo.github.io/celestial-laser-heart/sitemap.xml
